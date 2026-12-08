@@ -1,0 +1,87 @@
+/* ==========================================================================
+   The Daily Edit — Global Magazine Styles & Palette
+   Palette: Crisp Newsprint (#FFFFFF / #F6F6F7), Rich Ink (#18181B),
+            Burnt Terracotta (#B93815), Muted Zinc (#52525B)
+   ========================================================================== */
+
+:root {
+  --bg-page: #F6F6F7;
+  --bg-surface: #FFFFFF;
+  --bg-tint: #EFEFF1;
+
+  --ink-primary: #18181B;
+  --ink-secondary: #3F3F46;
+  --ink-muted: #64646D;
+
+  --accent-terra: #B93815;
+  --accent-terra-dark: #932B0E;
+  --accent-terra-soft: #FDF2EE;
+
+  --border-hairline: #E4E4E7;
+  --border-strong: #D4D4D8;
+
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --container-max: 1160px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+  --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

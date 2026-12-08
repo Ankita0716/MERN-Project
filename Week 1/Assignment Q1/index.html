@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Ankita Anil Gajbhiye — Third-year Information Technology Engineering Student & Aspiring Developer."
+  />
+  <title>Ankita Anil Gajbhiye — Portfolio</title>
+
+  <!-- Editorial serif & modern sans-serif typography with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand-logo" aria-label="Ankita Gajbhiye Portfolio Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Ankita Gajbhiye</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-nav">Let's Talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-layout">
+        <div class="hero-top-meta reveal">
+          <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+          <div class="status-pill" aria-label="Current academic status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Third-Year IT Engineering Student</span>
+          </div>
+        </div>
+
+        <div class="hero-rule" aria-hidden="true">
+          <span class="rule-line"></span>
+          <span class="rule-index">01 / INTRODUCTION</span>
+        </div>
+
+        <div class="hero-title-block">
+          <h1 class="hero-heading reveal" id="hero-heading">
+            <span class="hero-prefix">Hi, I'm</span>
+            <span class="hero-name">Ankita Anil Gajbhiye<span class="accent-period">.</span></span>
+          </h1>
+
+          <div class="hero-subrow reveal">
+            <p class="hero-role">Student &amp; Aspiring Developer</p>
+            <div class="hero-accent-mark" aria-hidden="true">
+              <span class="accent-circle"></span>
+              <span class="accent-cross"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom-grid reveal">
+          <p class="hero-intro">
+            Third-year Information Technology engineering student with academic project experience
+            in AI-based computer vision, full-stack web development and real-time monitoring
+            systems. Passionate about building practical software solutions while continuing to
+            learn and grow.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-footer-strip reveal" aria-hidden="true">
+          <span class="strip-item">B.E. Information Technology</span>
+          <span class="strip-divider"></span>
+          <span class="strip-item">Thane, Maharashtra</span>
+          <span class="strip-divider"></span>
+          <span class="strip-item">Scroll to explore &darr;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="about section section-tinted" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / ABOUT</span>
+          <h2 class="section-title" id="about-heading">A Little About Me.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-lead reveal">
+            <p class="lead-paragraph">
+              I am a third-year
+              <span class="keyword-highlight">Information Technology engineering student</span> at
+              <span class="keyword-highlight">VPM's College of Engineering, Thane (West)</span>,
+              maintaining a CGPA of 8.90 while building practical software solutions.
+            </p>
+
+            <p>
+              My academic projects span
+              <span class="keyword-highlight">AI-based computer vision</span>,
+              <span class="keyword-highlight">full-stack web development</span>, and real-time
+              monitoring systems—allowing me to connect backend logic, structured databases, and
+              thoughtful user interfaces.
+            </p>
+
+            <p>
+              I am interested in applying my programming, web development, and database skills to
+              solve meaningful problems while continuing to
+              <span class="keyword-highlight">learn and grow</span> in a professional environment.
+            </p>
+          </div>
+
+          <aside class="about-notes card reveal" aria-label="Personal overview notes">
+            <div class="notes-header">
+              <span class="notes-tag">AT A GLANCE</span>
+              <span class="notes-ornament" aria-hidden="true"></span>
+            </div>
+
+            <dl class="notes-list">
+              <div class="notes-item">
+                <dt>Background</dt>
+                <dd>B.E. — Information Technology (Third Year)</dd>
+              </div>
+              <div class="notes-item">
+                <dt>Academic Standing</dt>
+                <dd>CGPA 8.90 &bull; VPM's College of Engineering</dd>
+              </div>
+              <div class="notes-item">
+                <dt>Core Focus</dt>
+                <dd>AI Computer Vision, Full-Stack Web &amp; Real-Time Systems</dd>
+              </div>
+              <div class="notes-item">
+                <dt>Aspiration</dt>
+                <dd>Building practical software solutions &amp; growing in industry</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="education section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 / EDUCATION</span>
+          <h2 class="section-title" id="education-heading">My Learning Journey.</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-year">2026</span>
+            </div>
+            <div class="timeline-content card">
+              <h3 class="timeline-title">B.E. — Information Technology</h3>
+              <p class="timeline-institution">VPM's College of Engineering, Thane (West)</p>
+              <p class="timeline-description">
+                CGPA: 8.90. Third-year Information Technology engineering student with academic
+                project experience across AI-based computer vision, full-stack web applications,
+                databases, and real-time monitoring systems.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-year">2024</span>
+            </div>
+            <div class="timeline-content card">
+              <h3 class="timeline-title">Higher Secondary Certificate (HSC)</h3>
+              <p class="timeline-institution">CHM College, Ulhasnagar</p>
+              <p class="timeline-description">
+                Completed Higher Secondary Certificate with an aggregate score of 71%.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-year">2022</span>
+            </div>
+            <div class="timeline-content card">
+              <h3 class="timeline-title">Secondary School Certificate (SSC)</h3>
+              <p class="timeline-institution">Shivajirao S. Jondhale School, Ambernath East</p>
+              <p class="timeline-description">
+                Completed Secondary School Certificate with an aggregate score of 91%.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="skills section section-tinted" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04 / CAPABILITIES</span>
+          <h2 class="section-title" id="skills-heading">Foundations &amp; Skills.</h2>
+          <p class="section-subtitle">
+            Technical languages, frameworks, databases, and engineering domains applied across
+            academic coursework and projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-num">01</span>
+              <h3 class="skill-category">Programming Languages</h3>
+            </div>
+            <ul class="skill-tags" aria-label="Programming Languages">
+              <li class="skill-tag">Java</li>
+              <li class="skill-tag">C</li>
+              <li class="skill-tag">JavaScript</li>
+              <li class="skill-tag">Python</li>
+            </ul>
+            <p class="skill-note">Core languages used across coursework &amp; projects</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-num">02</span>
+              <h3 class="skill-category">Web Development</h3>
+            </div>
+            <ul class="skill-tags" aria-label="Web Development">
+              <li class="skill-tag">React.js</li>
+              <li class="skill-tag">HTML</li>
+              <li class="skill-tag">CSS</li>
+              <li class="skill-tag">Node.js</li>
+              <li class="skill-tag">Express.js</li>
+            </ul>
+            <p class="skill-note">Frontend interfaces &amp; backend server development</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-num">03</span>
+              <h3 class="skill-category">Tools &amp; Technologies</h3>
+            </div>
+            <ul class="skill-tags" aria-label="Tools and Technologies">
+              <li class="skill-tag">MongoDB</li>
+              <li class="skill-tag">MySQL</li>
+              <li class="skill-tag">Git</li>
+              <li class="skill-tag">GitHub</li>
+              <li class="skill-tag">Postman</li>
+              <li class="skill-tag">VS Code</li>
+            </ul>
+            <p class="skill-note">Databases, version control &amp; API testing tools</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-num">04</span>
+              <h3 class="skill-category">Areas of Interest</h3>
+            </div>
+            <ul class="skill-tags" aria-label="Areas of Interest">
+              <li class="skill-tag">AI Computer Vision</li>
+              <li class="skill-tag">Full-Stack Web</li>
+              <li class="skill-tag">Real-Time Monitoring</li>
+              <li class="skill-tag">Database Systems</li>
+            </ul>
+            <p class="skill-note">Domains explored through academic engineering builds</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="projects section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="projects-header-row reveal">
+          <div class="section-header">
+            <span class="section-index">05 / WORK</span>
+            <h2 class="section-title" id="projects-heading">Selected Works.</h2>
+            <p class="section-subtitle">
+              Selected engineering projects in assistive computer vision, real-time monitoring,
+              and full-stack web development.
+            </p>
+          </div>
+
+          <div class="projects-controls" aria-label="Project carousel controls">
+            <button
+              type="button"
+              class="carousel-btn"
+              id="projectsPrev"
+              aria-label="Previous project"
+              aria-controls="projectsTrack"
+            >
+              <span aria-hidden="true">&larr;</span>
+            </button>
+            <button
+              type="button"
+              class="carousel-btn"
+              id="projectsNext"
+              aria-label="Next project"
+              aria-controls="projectsTrack"
+            >
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="projects-carousel"
+          id="projectsTrack"
+          tabindex="0"
+          role="region"
+          aria-label="Projects list"
+        >
+          <article class="project-card card reveal">
+            <div class="project-meta">
+              <span class="project-number">PROJECT 01</span>
+              <span class="project-type">Group Project</span>
+            </div>
+
+            <p class="project-category">AI / Computer Vision</p>
+            <h3 class="project-title">VisionGuide AI</h3>
+
+            <p class="project-description">
+              An AI-based assistive vision and navigation system designed to detect pedestrians,
+              vehicles, animals, potholes, stairs and traffic signals from camera input. It
+              estimates approximate distance and direction to help users identify potential
+              obstacles and navigate more safely.
+            </p>
+
+            <ul class="project-stack" aria-label="Technology stack">
+              <li>Python</li>
+              <li>YOLOv8 Nano</li>
+              <li>PyTorch</li>
+              <li>Ultralytics</li>
+              <li>OpenCV</li>
+              <li>NumPy</li>
+              <li>Flask</li>
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>HTML5 Canvas</li>
+              <li>Web Speech API</li>
+            </ul>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/Chinmmaayyy/vision_guide.git"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View VisionGuide AI repository on GitHub"
+              >
+                <span>GitHub</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card card reveal">
+            <div class="project-meta">
+              <span class="project-number">PROJECT 02</span>
+              <span class="project-type">Group Project</span>
+            </div>
+
+            <p class="project-category">Real-Time Monitoring</p>
+            <h3 class="project-title">Device Usage Tracker</h3>
+
+            <p class="project-description">
+              A real-time device monitoring and usage tracking system that monitors application
+              usage and device activity, providing insights through a dashboard.
+            </p>
+
+            <ul class="project-stack" aria-label="Technology stack">
+              <li>Python</li>
+              <li>psutil</li>
+              <li>Firebase</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Vite</li>
+            </ul>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/Chinmmaayyy/parental_usage_device_tracker.git"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Device Usage Tracker repository on GitHub"
+              >
+                <span>GitHub</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card card reveal">
+            <div class="project-meta">
+              <span class="project-number">PROJECT 03</span>
+              <span class="project-type">Full-Stack Web Development</span>
+            </div>
+
+            <p class="project-category">Web Application</p>
+            <h3 class="project-title">Subscription Manager</h3>
+
+            <p class="project-description">
+              A web-based subscription management application designed to organize active and expired
+              subscriptions, manage subscription records, track renewal dates and monitor recurring
+              payments.
+            </p>
+
+            <ul class="project-stack" aria-label="Technology stack">
+              <li>React</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>MySQL</li>
+              <li>Spring Data JPA/Hibernate</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact section section-tinted" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="section-index">06 / CONTACT</span>
+            <h2 class="section-title" id="contact-heading">Let's Connect.</h2>
+            <p class="contact-lead">
+              Have an idea, opportunity or just want to connect? I'd love to hear from you.
+            </p>
+
+            <ul class="contact-channels">
+              <li class="channel-item">
+                <span class="channel-label">Email</span>
+                <a href="mailto:aagajbhiye2024@vpmcoethane.org" class="channel-link">
+                  aagajbhiye2024@vpmcoethane.org
+                </a>
+              </li>
+              <li class="channel-item">
+                <span class="channel-label">Phone</span>
+                <a href="tel:+919175709202" class="channel-link">
+                  9175709202
+                </a>
+              </li>
+              <li class="channel-item">
+                <span class="channel-label">GitHub</span>
+                <a
+                  href="https://github.com/Ankita0716"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="channel-link"
+                >
+                  github.com/Ankita0716
+                </a>
+              </li>
+              <li class="channel-item">
+                <span class="channel-label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/ankita-gajbhiye-07688b36a"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="channel-link"
+                >
+                  linkedin.com/in/ankita-gajbhiye-07688b36a
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form card reveal" id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="senderName">Name</label>
+              <input
+                type="text"
+                id="senderName"
+                name="name"
+                placeholder="Your name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="senderEmail">Email</label>
+              <input
+                type="email"
+                id="senderEmail"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="5"
+                placeholder="Share a note, idea, or question..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <span>Send Message</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">Ankita Anil Gajbhiye</p>
+          <p class="footer-closing">Designed with restraint, curiosity, and attention to detail.</p>
+        </div>
+
+        <ul class="footer-links" aria-label="Social links">
+          <li><a href="mailto:aagajbhiye2024@vpmcoethane.org">Email</a></li>
+          <li>
+            <a href="https://github.com/Ankita0716" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/ankita-gajbhiye-07688b36a"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Ankita Anil Gajbhiye. All rights reserved.</p>
+        <a href="#home" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

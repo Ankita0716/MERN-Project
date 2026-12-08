@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of Artificial Intelligence in Everyday Tools",
+    "excerpt": "Explore how thoughtful artificial intelligence features are quietly reshaping the software we rely on every day.",
+    "content": "Artificial intelligence is moving beyond standalone chat windows and becoming a quiet, supportive layer inside everyday tools. From smarter accessibility assistants that describe surroundings in real time to intelligent code completion, the most useful systems focus on clarity, speed, and human control. As engineers and students build the next generation of applications, designing transparent interfaces around AI capabilities matters just as much as the underlying models.",
+    "author": "Aarav Kulkarni",
+    "date": "2026-11-28",
+    "category": "Technology",
+    "readTime": "5 min read",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "The Art of Creative Thinking Under Constraints",
+    "excerpt": "Discover simple habits to spark fresh ideas and approach familiar challenges from new angles.",
+    "content": "Creativity rarely thrives when every option is wide open. Often, our clearest breakthroughs happen inside deliberate boundaries—a tight deadline, a limited color palette, or a small project scope. By writing down rough sketches before opening an editor and stepping away for short walks between problem-solving sessions, you give your mind space to connect unrelated concepts into original solutions.",
+    "author": "Meera Deshmukh",
+    "date": "2026-11-25",
+    "category": "Lifestyle",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 3,
+    "title": "Why Component-Driven Thinking Makes React Easier to Learn",
+    "excerpt": "Breaking a complex web interface into small, single-purpose React components turns overwhelming pages into manageable building blocks.",
+    "content": "When beginners first open a large web project, seeing hundreds of lines of markup in a single file can feel intimidating. React encourages a different habit: look at a page as a tree of focused pieces—a Header, a SearchBar, a Card, and a Footer. Once each component has clear props and predictable local state, debugging becomes faster and reusing layouts across pages feels natural.",
+    "author": "Rohan Verma",
+    "date": "2026-11-22",
+    "category": "Programming",
+    "readTime": "6 min read"
+  },
+  {
+    "id": 4,
+    "title": "Designing Readable Typography for Digital Magazines",
+    "excerpt": "Good editorial design begins with line length, contrast, and calm spacing that let readers focus on the words.",
+    "content": "Great reading platforms feel effortless because typography decisions stay invisible. Pairing an expressive serif headline face with a crisp sans-serif body font establishes hierarchy immediately, while limiting paragraph widths to roughly 60 to 70 characters keeps eye movement comfortable. Generous vertical spacing around pull quotes and metadata gives every story room to breathe.",
+    "author": "Naina Kapoor",
+    "date": "2026-11-19",
+    "category": "Design",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 5,
+    "title": "Active Recall Habits That Actually Stick During Semester Exams",
+    "excerpt": "Move beyond passive re-reading with practical study loops that strengthen long-term understanding.",
+    "content": "Highlighting whole chapters feels productive in the moment, yet recall often fades within days. Replacing passive review with short self-quizzes, teaching concepts aloud in plain language, and spacing practice sessions across the week builds durable memory. Even twenty focused minutes of explaining a data structure on paper beats two hours of skimming slides.",
+    "author": "Siddharth Nair",
+    "date": "2026-11-16",
+    "category": "Education",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 6,
+    "title": "Edge Computing and Real-Time Sensor Dashboards Explained",
+    "excerpt": "A look at why processing lightweight telemetry close to devices reduces latency and keeps dashboards responsive.",
+    "content": "Modern monitoring systems collect continuous streams of metrics—from CPU usage and active processes to environmental readings. Sending raw unfiltered noise over the network wastes bandwidth and slows alerts. Performing quick threshold checks near the source and syncing clean summaries to cloud databases keeps real-time dashboards snappy and reliable.",
+    "author": "Ananya Joshi",
+    "date": "2026-11-13",
+    "category": "Technology",
+    "readTime": "6 min read"
+  },
+  {
+    "id": 7,
+    "title": "Writing Clean JavaScript Array Pipelines with map and filter",
+    "excerpt": "Learn how combining filter() and map() eliminates fragile loops and keeps UI rendering code expressive.",
+    "content": "Filtering lists and transforming data are two of the most common tasks in frontend development. Instead of mutating temporary arrays inside nested for-loops, chaining filter() to select matching items followed by map() to render JSX keeps data flow declarative. Every step becomes easier to read, test, and explain during code reviews.",
+    "author": "Rohan Verma",
+    "date": "2026-11-10",
+    "category": "Programming",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 8,
+    "title": "Digital Minimalism: Curating a Calmer Study Workspace",
+    "excerpt": "Small adjustments to notifications, open tabs, and desk routines can restore deep focus for students and developers.",
+    "content": "Constant alerts fragment attention long before we notice the fatigue. Grouping study materials into dedicated browser profiles, muting non-essential notifications during 45-minute work blocks, and ending the day with a simple three-item checklist for tomorrow creates calm momentum without rigid productivity rules.",
+    "author": "Meera Deshmukh",
+    "date": "2026-11-07",
+    "category": "Lifestyle",
+    "readTime": "3 min read"
+  },
+  {
+    "id": 9,
+    "title": "Color Contrast and Accessibility Essentials for Web Builders",
+    "excerpt": "Why checking contrast ratios and keyboard focus states early makes interfaces better for every visitor.",
+    "content": "Accessible design is not an afterthought reserved for final audits—it starts when choosing your first palette and button styles. Ensuring readable text contrast, visible keyboard focus outlines, and descriptive button labels helps screen reader users, keyboard navigators, and anyone reading on a sunlit screen.",
+    "author": "Naina Kapoor",
+    "date": "2026-11-04",
+    "category": "Design",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 10,
+    "title": "How Building Small Mini-Projects Accelerates Engineering Confidence",
+    "excerpt": "Turning classroom concepts into focused weekend builds bridges the gap between theory and real-world software.",
+    "content": "Reading documentation teaches syntax, but shipping a small self-contained project teaches judgment. Whether it is a blog filter powered by local JSON or a personal expense tracker, finishing an end-to-end build forces you to solve layout bugs, structure state cleanly, and think from a user's perspective.",
+    "author": "Siddharth Nair",
+    "date": "2026-10-30",
+    "category": "Education",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 11,
+    "title": "Understanding State vs. Props Without the Confusion",
+    "excerpt": "A practical mental model for deciding when data belongs in parent state and when it should arrive as props.",
+    "content": "One of the earliest questions in React is where data should live. Think of props as arguments passed into a function—read-only inputs controlled by the parent. State is the component's own memory that changes over time in response to user input, clicks, or filters. Lifting shared state up to the closest common parent lets SearchBar and CategoryFilter stay effortlessly in sync.",
+    "author": "Aarav Kulkarni",
+    "date": "2026-10-26",
+    "category": "Programming",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 12,
+    "title": "Quiet Web Interfaces: Designing Without Visual Noise",
+    "excerpt": "How restraint in borders, shadows, and color accents creates digital publications readers genuinely enjoy.",
+    "content": "When every card competes with bright gradients and heavy drop shadows, nothing stands out. Modern editorial web platforms rely on subtle hairline dividers, consistent alignment grids, and one deliberate accent color to guide the eye naturally from headline to story.",
+    "author": "Naina Kapoor",
+    "date": "2026-10-21",
+    "category": "Design",
+    "readTime": "4 min read"
+  }
+]
