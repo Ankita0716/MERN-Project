@@ -1,0 +1,27 @@
+{
+  "name": "user-authentication-api",
+  "version": "1.0.0",
+  "description": "User Authentication REST API built with Node.js, Express.js, MongoDB, bcryptjs, and JWT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "authentication",
+    "jwt",
+    "bcryptjs",
+    "express",
+    "mongodb",
+    "mongoose"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  }
+}
