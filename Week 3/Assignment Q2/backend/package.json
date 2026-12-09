@@ -1,0 +1,23 @@
+{
+  "name": "image-upload-backend",
+  "version": "1.0.0",
+  "description": "Express + Multer image upload REST API for Week 3 Assignment Q2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "express",
+    "multer",
+    "file-upload",
+    "image-upload"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
